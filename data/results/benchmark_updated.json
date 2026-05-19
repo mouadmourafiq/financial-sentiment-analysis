@@ -1,0 +1,9 @@
+{
+  "textblob_seconds": 2.09,
+  "vader_seconds": 101.71,
+  "finbert_cpu_seconds": 1316.24,
+  "finbert_gpu_seconds": 26.8,
+  "gpu_speedup": 49.1,
+  "n_phrasebank": 2259,
+  "n_twitter": 9536
+}
