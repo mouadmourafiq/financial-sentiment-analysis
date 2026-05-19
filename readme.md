@@ -205,9 +205,8 @@ Valence Aware Dictionary and sEntiment Reasoner. Designed for social media text,
 
 | Dataset | Source | Size | Labels |
 |---|---|---|---|
-| Financial PhraseBank | [Malo et al., 2014](https://www.researchgate.net/publication/251231364_FinancialPhraseBank-v10) | 2,264 sentences | positive / neutral / negative |
-| Twitter Financ 00..ial News | [Kaggle](https://www.kaggle.com/datasets/sulphatet/twitter-financial-news) | 9,543 tweets | positive / neutral / negative |
-
+| Financial PhraseBank | [Hugging Face – financial_phrasebank](https://huggingface.co/datasets/financial_phrasebank) | 2,264 sentences | positive / neutral / negative |
+| Twitter Financial News | [Hugging Face – zeroshot/twitter-financial-news-sentiment](https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment) | 9,543 tweets | positive / neutral / negative |
 ---
 
 ## 👤 Author
